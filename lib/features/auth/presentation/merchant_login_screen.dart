@@ -45,7 +45,7 @@ class _MerchantLoginScreenState extends ConsumerState<MerchantLoginScreen> {
         duration: Duration(seconds: 1),
       ),
     );
-    context.go('/profile');
+    context.go('/dashboard');
   }
 
   void _showForgotPasswordSheet() {
@@ -188,7 +188,7 @@ class _MerchantLoginScreenState extends ConsumerState<MerchantLoginScreen> {
                               identifier: otpPhoneCtrl.text,
                               rememberMe: _rememberMe,
                             );
-                        context.go('/profile');
+                        context.go('/dashboard');
                       }
                     },
                     child: Text(otpSent ? 'Verify & Log In' : 'Send OTP'),
